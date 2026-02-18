@@ -1,0 +1,15 @@
+# GameMaker
+*.yyz
+*.yymps
+*.yydebug
+*.yyp.bak
+
+# Build/cache folders
+/build/
+/cache/
+/output/
+/tmp/
+
+# OS junk
+.DS_Store
+Thumbs.db
